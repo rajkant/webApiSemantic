@@ -1,0 +1,6 @@
+@WebApiSemantic_HostAddress = http://localhost:5073
+
+GET {{WebApiSemantic_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
